@@ -32,14 +32,14 @@ both on my own and in teams.
 
 ## Projects
 
-### By my self
+### By myslef
 
 | Project | Description | Tech |
 |---|---|---|
-| ![NigerShop](https://github.com/ibozag03-glitch/NigerShop) | Multi-vendor marketplace (in development) | Laravel, Inertia, React |
-| ![Messaging-API](https://github.com/ibozag03-glitch/Messaging-API) | Messaging API with JWT authentication | Symfony, API Platform |
-| ![FindIt](https://github.com/ibozag03-glitch/FindIt) | Classified ads app with favorites and messaging (team project) | PHP, MySQL, React |
-| ![QuizGalaxy](https://github.com/ibozag03-glitch/QuizGalaxy) | Multiple-choice quiz app with result history (team project) | PHP, MySQL |
+| [NigerShop](https://github.com/ibozag03-glitch/NigerShop) | Multi-vendor marketplace (in development) | Laravel, Inertia, React |
+| [Messaging-API](https://github.com/ibozag03-glitch/Messaging-API) | Messaging API with JWT authentication | Symfony, API Platform |
+| [FindIt](https://github.com/ibozag03-glitch/FindIt) | Classified ads app with favorites and messaging (team project) | PHP, MySQL, React |
+| [QuizGalaxy](https://github.com/ibozag03-glitch/QuizGalaxy) | Multiple-choice quiz app with result history (team project) | PHP, MySQL |
 
 ### With BIMdev
 
