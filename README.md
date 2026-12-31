@@ -1,6 +1,6 @@
 # Hi there, I'm ibozag :)
 
-### Full-Stack Web Developer with a back-end focus
+### Full-Stack Web Developer currently focused in back-end development
 
 I build web applications and APIs with PHP (Symfony, Laravel) and React,
 both on my own and in teams.
