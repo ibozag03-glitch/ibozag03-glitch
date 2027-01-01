@@ -8,8 +8,8 @@ Lately, I've been working on **[NigerShop](https://github.com/ibozag03-glitch/Ni
 a marketplace for merchants in Niger. It's not ***live*** for the moment but it is comming soon ;) 
 
 ### Here is my tech stack & tools
-![Back-end](https://skillicons.dev/icons?i=php,symfony,laravel,mysql,sqlite) 
-![Front-end](https://skillicons.dev/icons?i=js,react,tailwind,bootstrap) 
+![Back-end](https://skillicons.dev/icons?i=php,laravel,symfony,nodejs,mysql,sqlite) 
+![Front-end](https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap) 
 ![Tools](https://skillicons.dev/icons?i=git,github,docker,vite,figma)
 
 I also carry out projects as part of a team with the organization [BIMdev](https://github.com/BIMdevB2).
